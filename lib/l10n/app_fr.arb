@@ -1,0 +1,29 @@
+{
+  "@@locale": "fr",
+
+  "languageSettingsTitle": "Paramètres de langue",
+  "saveLanguageButton": "Enregistrer la langue",
+  "languageSaved": "Langue mise à jour",
+
+
+  "appName": "SNCFT App",
+  "loginTitle": "Connexion",
+  "signInAsUser": "Se connecter en tant qu’utilisateur",
+  "emailHint": "E-mail",
+  "passwordHint": "Mot de passe",
+  "signInButton": "Se connecter",
+  "forgotPassword": "Mot de passe oublié ?",
+  "or": "ou",
+  "continueWithFacebook": "Continuer avec Facebook",
+  "continueWithGoogle": "Continuer avec Google",
+  "signUp": "Créer un compte",
+  "noAccount": "Pas de compte ?",
+  "dashboardTitle": "Tableau de bord",
+  "settingsTitle": "Paramètres",
+  "language": "Langue",
+  "logout": "Se déconnecter",
+  "resetPassword": "Réinitialiser le mot de passe",
+  "verificationCode": "Code de vérification",
+  "newPassword": "Nouveau mot de passe",
+  "confirmNewPassword": "Confirmer le nouveau mot de passe"
+}
